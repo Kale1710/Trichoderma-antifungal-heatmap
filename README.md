@@ -24,5 +24,16 @@ Cluster rows using SciPy hierarchical agglomerative clustering, Euclidean distan
 ## Suggested manuscript methods
 Growth inhibition percentages were visualized in Python using Matplotlib. Hierarchical agglomerative clustering of Trichoderma isolates was performed using SciPy with Euclidean distance, average linkage and optimal leaf ordering, based on unscaled inhibition profiles across the seven fungal pathogens. Pathogen columns were kept in their original order.
 
-## Citation and licensing
-Before public release, confirm author names, institutional permission to release the data, and an appropriate code/data license. Archive a tagged release in Zenodo for a DOI. No DOI or public repository has been created by this package.
+## Authors
+
+- Andrijana Pavlović – Agrounik, Serbia
+- Nikola Ðorđević – Agrounik, Serbia
+- Jovana Kaljević – Agrounik, Serbia
+- Milica Baloš – Agrounik, Serbia
+- Predrag Milovanović – Agrounik, Serbia
+- Snežana Nikola Ðorđević – Agrounik, Serbia
+
+## Citation
+
+If you use this code or dataset, please cite the associated
+conference publication and this GitHub repository.
